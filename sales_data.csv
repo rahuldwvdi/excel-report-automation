@@ -1,0 +1,21 @@
+Date,Salesperson,Region,Product,Units Sold,Unit Price,Notes
+2024-01-03,Amit Sharma,North,Laptop,5,45000,ok
+2024-01-05,Priya Singh,South,Phone,12,15000,
+2024-01-07,,West,Tablet,3,22000,duplicate
+2024-01-08,Ravi Kumar,North,Laptop,7,45000,
+2024-01-10,Priya Singh,South,Phone,,15000,missing
+2024-01-12,Amit Sharma,East,Tablet,4,22000,ok
+2024-01-15,Neha Gupta,West,Phone,9,15000,
+2024-01-17,Ravi Kumar,North,Laptop,6,45000,ok
+2024-01-20,,South,Tablet,2,22000,
+2024-01-22,Neha Gupta,East,Phone,11,15000,ok
+2024-01-25,Amit Sharma,North,Laptop,8,45000,
+2024-01-28,Priya Singh,West,Tablet,5,22000,ok
+2024-02-01,Ravi Kumar,South,Phone,14,15000,
+2024-02-03,Neha Gupta,North,Laptop,3,45000,ok
+2024-02-05,Amit Sharma,East,Phone,10,15000,
+2024-02-08,Priya Singh,North,Laptop,6,45000,ok
+2024-02-10,Ravi Kumar,West,Tablet,7,22000,
+2024-02-12,Neha Gupta,South,Phone,13,15000,ok
+2024-02-15,Amit Sharma,North,Laptop,4,45000,
+2024-02-18,Priya Singh,East,Tablet,6,22000,ok
